@@ -225,15 +225,6 @@ Browse the live portfolio for the complete project showcase, automotive visuals,
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=AkshithPeri7&theme=tokyonight&hide_border=true" alt="GitHub current streak, longest streak, and total contributions"/>
-
-</div>
-
----
 
 ## 📄 Published Research
 
@@ -287,6 +278,15 @@ Published in the *Journal of Emerging Technologies and Innovative Research (JETI
 </div>
 
 *Toolbox reflects technologies documented across the repositories featured above.*
+
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=AkshithPeri7&theme=tokyonight&hide_border=true" alt="GitHub current streak, longest streak, and total contributions"/>
+
+</div>
 
 ---
 
