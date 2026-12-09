@@ -71,15 +71,7 @@ A full-stack financial workspace combining equity analytics, portfolio tracking 
 
 **Technologies:** Python · FastAPI · Next.js · React · TypeScript · PostgreSQL · SQLAlchemy · Docker
 
-
-### 4. 🌱 [AgriScan](https://github.com/AkshithPeri7/AgriScan)
-
-**Multilingual AI-Powered Smart Agriculture Platform**
-
-A cross-platform web and native Android assistant designed for Indian farmers. AgriScan combines local multimodal leaf and soil assessment using Ollama's `gemma3:4b`, 13 Indian-language UI and voice accessibility, AI video consultation, exportable diagnosis reports, live weather and spray-window advisories, seasonal crop planning, fertilizer calculations, tank-mix safety checks, and KVK/RSK locator workflows. Its crop registry covers 17 Indian crops.
-
-**Technologies:** Python · FastAPI · React · Vite · Ollama · Capacitor · Android · SQLite · Open-Meteo
-### 5. 🔎 [PlagiaScan](https://github.com/AkshithPeri7/PlagiaScan)
+### 4. 🔎 [PlagiaScan](https://github.com/AkshithPeri7/PlagiaScan)
 
 **Code Similarity & Plagiarism Checker**
 
@@ -87,7 +79,7 @@ A hackathon project for checking code similarity. Its documented workflow uses a
 
 **Technologies:** Python · Flask · MySQL
 
-### 6. 🛡️ [CaseVault](https://github.com/AkshithPeri7/CaseVault)
+### 5. 🛡️ [CaseVault](https://github.com/AkshithPeri7/CaseVault)
 
 **Digital Evidence & Chain-of-Custody Management**
 
@@ -95,7 +87,7 @@ A digital evidence management system focused on verifiable chain of custody. It 
 
 **Technologies:** Python · Django · SQLite · SHA-256 · Ed25519
 
-### 7. 💳 [AffordIQ — Buy or Wait?](https://github.com/AkshithPeri7/AffordIQ-HackerRank-September26)
+### 6. 💳 [AffordIQ — Buy or Wait?](https://github.com/AkshithPeri7/AffordIQ-HackerRank-September26)
 
 **Financial Affordability & Payment-Planning Agent**
 
@@ -103,7 +95,7 @@ An original HackerRank hackathon project that reconstructs financial timelines, 
 
 **Focus:** Financial modelling · Cash-flow projections · Payment strategy evaluation · Financial safety checks
 
-### 8. 🤖 [Math Telegram Bot](https://github.com/AkshithPeri7/Math-Telegram-Bot-Using-Python)
+### 7. 🤖 [Math Telegram Bot](https://github.com/AkshithPeri7/Math-Telegram-Bot-Using-Python)
 
 **Python-Based Mathematics Utility Bot**
 
@@ -111,7 +103,7 @@ A Telegram bot project associated with a published research paper. The documente
 
 **Technologies:** Python · Telegram Bot API · python-telegram-bot
 
-### 9. 🩸 [Blood Bank Management](https://github.com/AkshithPeri7/Blood-Bank-Management)
+### 8. 🩸 [Blood Bank Management](https://github.com/AkshithPeri7/Blood-Bank-Management)
 
 **Desktop Blood-Bank Management System**
 
@@ -119,6 +111,13 @@ A desktop application for managing donor records, blood-group inventory, request
 
 **Technologies:** Python · Tkinter · MySQL
 
+### 9. 🌱 [AgriScan](https://github.com/AkshithPeri7/AgriScan)
+
+**Multilingual AI-Powered Smart Agriculture Platform**
+
+A cross-platform web and native Android assistant designed for Indian farmers. AgriScan combines local multimodal leaf and soil assessment using Ollama's `gemma3:4b`, 13 Indian-language UI and voice accessibility, AI video consultation, exportable diagnosis reports, live weather and spray-window advisories, seasonal crop planning, fertilizer calculations, tank-mix safety checks, and KVK/RSK locator workflows. Its crop registry covers 17 Indian crops.
+
+**Technologies:** Python · FastAPI · React · Vite · Ollama · Capacitor · Android · SQLite · Open-Meteo
 
 ---
 
