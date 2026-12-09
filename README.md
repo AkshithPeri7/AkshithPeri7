@@ -12,7 +12,7 @@
   <a href="https://akshith-peri.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Visit-My%20Portfolio-7AA2F7?style=for-the-badge&logo=vercel&logoColor=1A1B27" alt="Visit my portfolio"/></a>
 </p>
 
-*I enjoy building end-to-end applications, working with data, and exploring practical AI-powered solutions.*
+*Computer Science student interested in full-stack development, data-driven applications, and practical AI-powered solutions.*
 
 </div>
 
@@ -39,7 +39,7 @@ Exploring data processing, financial modelling, applied AI, intelligent tools, a
 
 - 🔭 I learn by building practical projects and experimenting with new technologies.
 - 🌱 I enjoy turning complex ideas into useful, working products.
-- 🤝 Interested in open-source exploration, collaboration, and continuous improvement.
+- 🤝 Interested in collaborative problem-solving, learning from real-world projects, and continuous improvement.
 
 ---
 
@@ -280,21 +280,16 @@ Published in the *Journal of Emerging Technologies and Innovative Research (JETI
 
 ---
 
-## 📊 GitHub Statistics
+## 📬 Connect
 
 <div align="center">
 
-<a href="https://github.com/AkshithPeri7">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AkshithPeri7&theme=tokyonight" alt="GitHub profile contribution summary"/>
-</a>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=AkshithPeri7&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<a href="https://github.com/AkshithPeri7"><img src="https://img.shields.io/badge/GitHub-Follow_my_work-24283B?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="GitHub profile"/></a>
+<a href="https://akshith-peri.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore_my_projects-7AA2F7?style=for-the-badge&logo=vercel&logoColor=1A1B27" alt="Portfolio"/></a>
+<a href="https://www.jetir.org/view?paper=JETIR2507096"><img src="https://img.shields.io/badge/Research-Read_my_publication-9ECE6A?style=for-the-badge&logo=googlescholar&logoColor=1A1B27" alt="Published research"/></a>
 
 </div>
 
----
 
 <div align="center">
 
