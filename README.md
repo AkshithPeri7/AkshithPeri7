@@ -284,12 +284,13 @@ Published in the *Journal of Emerging Technologies and Innovative Research (JETI
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AkshithPeri7&show_icons=true&hide_border=true&rank_icon=github&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshithPeri7&layout=compact&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5" alt="Top languages"/>
+<a href="https://github.com/AkshithPeri7">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AkshithPeri7&theme=tokyonight" alt="GitHub profile contribution summary"/>
+</a>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=AkshithPeri7&hide_border=true&background=1A1B27&ring=7AA2F7&fire=BB9AF7&currStreakLabel=C0CAF5&sideLabels=C0CAF5&currStreakNum=7DCFFF&sideNums=7DCFFF&dates=565F89" alt="GitHub contribution streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=AkshithPeri7&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
