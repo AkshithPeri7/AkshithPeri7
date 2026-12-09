@@ -45,102 +45,57 @@ Exploring data processing, financial modelling, applied AI, intelligent tools, a
 
 ## 🚀 Featured Projects
 
-A selection of projects across full-stack development, data-driven systems, and applied AI. Explore the repositories to see implementation details, technologies, and progress.
+A selection of projects across full-stack engineering, quantitative finance, cybersecurity, applied AI, and research. The order follows the project lineup on my [portfolio](https://akshith-peri.vercel.app/).
 
-### 🌐 Full-Stack Development
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🚘 <a href="https://github.com/AkshithPeri7/AutoVerse-The-CarApp">AutoVerse</a></h3>
+### 1. 🚘 [AutoVerse](https://github.com/AkshithPeri7/AutoVerse-The-CarApp)
 
 **3D Digital Showroom & AI Car Buying Advisor**
 
-An automotive platform for the Indian market. Features include interactive 3D vehicle inspection, side-by-side variant comparisons, feature-difference detection, on-road price estimates, EMI calculations, and an automotive buying assistant.
+An automotive platform for the Indian market with interactive 3D vehicle inspection, side-by-side variant comparisons, feature-difference detection, on-road price estimates, EMI calculations, and an automotive buying assistant.
 
-**Technologies**
+**Technologies:** React Native · Expo · Three.js · Node.js · Express
 
-![React Native](https://img.shields.io/badge/React_Native-24283B?style=flat&logo=react&logoColor=7DCFFF)
-![Expo](https://img.shields.io/badge/Expo-24283B?style=flat&logo=expo&logoColor=C0CAF5)
-![Three.js](https://img.shields.io/badge/Three.js-24283B?style=flat&logo=threedotjs&logoColor=7AA2F7)
-![Node.js](https://img.shields.io/badge/Node.js-24283B?style=flat&logo=nodedotjs&logoColor=9ECE6A)
-![Express](https://img.shields.io/badge/Express-24283B?style=flat&logo=express&logoColor=C0CAF5)
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🛡️ <a href="https://github.com/AkshithPeri7/CaseVault">CaseVault</a></h3>
-
-**Digital Evidence & Chain-of-Custody Management**
-
-A digital evidence management system focused on verifiable chain of custody. It documents SHA-256 file fingerprints, hash-linked audit records, Ed25519 signatures, role-based workflows, evidence transfers, and tamper verification.
-
-**Technologies**
-
-![Python](https://img.shields.io/badge/Python-24283B?style=flat&logo=python&logoColor=7AA2F7)
-![Django](https://img.shields.io/badge/Django-24283B?style=flat&logo=django&logoColor=9ECE6A)
-![SQLite](https://img.shields.io/badge/SQLite-24283B?style=flat&logo=sqlite&logoColor=7DCFFF)
-![Security](https://img.shields.io/badge/Cryptography-24283B?style=flat&logo=letsencrypt&logoColor=C0CAF5)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🏦 <a href="https://github.com/AkshithPeri7/nexabank">NexaBank</a></h3>
+### 2. 🏦 [NexaBank](https://github.com/AkshithPeri7/NexaBank)
 
 **Digital Banking Application**
 
 A digital banking application with account dashboards, transfers, loan management, multiple account types, KYC workflows, and an admin portal.
 
-**Technologies**
+**Technologies:** JavaScript · Node.js · Express · MySQL · Supabase
 
-![JavaScript](https://img.shields.io/badge/JavaScript-24283B?style=flat&logo=javascript&logoColor=E0AF68)
-![Node.js](https://img.shields.io/badge/Node.js-24283B?style=flat&logo=nodedotjs&logoColor=9ECE6A)
-![Express](https://img.shields.io/badge/Express-24283B?style=flat&logo=express&logoColor=C0CAF5)
-![MySQL](https://img.shields.io/badge/MySQL-24283B?style=flat&logo=mysql&logoColor=7DCFFF)
-![Supabase](https://img.shields.io/badge/Supabase-24283B?style=flat&logo=supabase&logoColor=9ECE6A)
+### 3. 📈 [QuantWeave](https://github.com/AkshithPeri7/QuantWeave)
 
-</td>
-<td width="50%" valign="top">
+**Quantitative Financial Intelligence & Research Platform**
 
-<h3>🔎 <a href="https://github.com/AkshithPeri7/PlagiaScan">PlagiaScan</a></h3>
+A full-stack financial workspace combining equity analytics, portfolio tracking with append-only transaction ledgers, mutual-fund research, market insights, algorithmic strategy backtesting, and an AI copilot with verified calculations and citations. Its quantitative modules include Wilder's RSI, XIRR with Newton-Raphson and bisection fallback, and next-bar backtesting with modeled execution costs.
+
+**Technologies:** Python · FastAPI · Next.js · React · TypeScript · PostgreSQL · SQLAlchemy · Docker
+
+### 4. 🔎 [PlagiaScan](https://github.com/AkshithPeri7/PlagiaScan)
 
 **Code Similarity & Plagiarism Checker**
 
 A hackathon project for checking code similarity. Its documented workflow uses a Flask backend, MySQL, Google Custom Search, text-similarity comparison, and optional AI-assisted analysis.
 
-**Technologies**
+**Technologies:** Python · Flask · MySQL
 
-![Python](https://img.shields.io/badge/Python-24283B?style=flat&logo=python&logoColor=7AA2F7)
-![Flask](https://img.shields.io/badge/Flask-24283B?style=flat&logo=flask&logoColor=C0CAF5)
-![MySQL](https://img.shields.io/badge/MySQL-24283B?style=flat&logo=mysql&logoColor=7DCFFF)
+### 5. 🛡️ [CaseVault](https://github.com/AkshithPeri7/CaseVault)
 
-</td>
-</tr>
-</table>
+**Digital Evidence & Chain-of-Custody Management**
 
-### 📊 Data Science & Decision Systems
+A digital evidence management system focused on verifiable chain of custody. It documents SHA-256 file fingerprints, hash-linked audit records, Ed25519 signatures, role-based workflows, evidence transfers, and tamper verification.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Technologies:** Python · Django · SQLite · SHA-256 · Ed25519
 
-<h3>💳 <a href="https://github.com/AkshithPeri7/hackerrank-orchestrate-september26">AffordIQ — Buy or Wait?</a></h3>
+### 6. 💳 [AffordIQ — Buy or Wait?](https://github.com/AkshithPeri7/AffordIQ-HackerRank-September26)
 
-**Original HackerRank Hackathon Project**
+**Financial Affordability & Payment-Planning Agent**
 
-I developed AffordIQ during the HackerRank hackathon. The challenge required participants to upload their project files into the provided challenge repository, which is why the project is hosted there.
-
-The system reconstructs financial timelines, projects 90-day cash flow, evaluates and ranks payment strategies, and validates that essential expenses and minimum balances remain protected. Its documented scoring path is deterministic and rule-based.
+An original HackerRank hackathon project that reconstructs financial timelines, projects 90-day cash flow, evaluates and ranks payment strategies, and checks that essential expenses and minimum balances remain protected. Its documented scoring path is deterministic and rule-based.
 
 **Focus:** Financial modelling · Cash-flow projections · Payment strategy evaluation · Financial safety checks
 
-</td>
-<td width="50%" valign="top">
-
-<h3>🤖 <a href="https://github.com/AkshithPeri7/Math-Telegram-Bot-Using-Python">Math Telegram Bot</a></h3>
+### 7. 🤖 [Math Telegram Bot](https://github.com/AkshithPeri7/Math-Telegram-Bot-Using-Python)
 
 **Python-Based Mathematics Utility Bot**
 
@@ -148,13 +103,21 @@ A Telegram bot project associated with a published research paper. The documente
 
 **Technologies:** Python · Telegram Bot API · python-telegram-bot
 
-</td>
-</tr>
-</table>
+### 8. 🩸 [Blood Bank Management](https://github.com/AkshithPeri7/Blood-Bank-Management)
 
-### 🐍 Other Application
+**Desktop Blood-Bank Management System**
 
-- 🩸 **[Blood Bank Management](https://github.com/AkshithPeri7/Blood-Bank-Management)** — Desktop blood-bank management system built with Python Tkinter and MySQL.
+A desktop application for managing donor records, blood-group inventory, requests, and blood availability.
+
+**Technologies:** Python · Tkinter · MySQL
+
+### 9. 🌱 [AgriScan](https://github.com/AkshithPeri7/AgriScan)
+
+**Multilingual AI-Powered Smart Agriculture Platform**
+
+A cross-platform web and native Android assistant designed for Indian farmers. AgriScan combines local multimodal leaf and soil assessment using Ollama's `gemma3:4b`, 13 Indian-language UI and voice accessibility, AI video consultation, exportable diagnosis reports, live weather and spray-window advisories, seasonal crop planning, fertilizer calculations, tank-mix safety checks, and KVK/RSK locator workflows. Its crop registry covers 17 Indian crops.
+
+**Technologies:** Python · FastAPI · React · Vite · Ollama · Capacitor · Android · SQLite · Open-Meteo
 
 ---
 
