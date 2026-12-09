@@ -240,19 +240,6 @@ Published in the *Journal of Emerging Technologies and Innovative Research (JETI
 
 ---
 
-## 🧠 Open-Source Exploration
-
-These are existing open-source repositories I explore. They are forks, and the upstream projects and original maintainers are credited:
-
-| Repository | Upstream project | Area |
-|---|---|---|
-| [Hindsight](https://github.com/AkshithPeri7/hindsight) | [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) | Agent memory system |
-| [RocketRide Server](https://github.com/AkshithPeri7/rocketride-server) | [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) | AI development environment and pipeline runtime |
-| [Nasiko](https://github.com/AkshithPeri7/nasiko) | [Nasiko-Labs/nasiko](https://github.com/Nasiko-Labs/nasiko) | Runtime for agents, coding harnesses, frameworks, and tools |
-
-*AffordIQ is my original hackathon solution, uploaded to the required HackerRank challenge repository.*
-
----
 
 ## 🧰 Tech Stack
 
