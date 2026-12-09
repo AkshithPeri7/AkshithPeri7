@@ -225,6 +225,16 @@ Browse the live portfolio for the complete project showcase, automotive visuals,
 
 ---
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=AkshithPeri7&theme=tokyonight&hide_border=true" alt="GitHub current streak, longest streak, and total contributions"/>
+
+</div>
+
+---
+
 ## 📄 Published Research
 
 **[Math Telegram Bot Using Python](https://www.jetir.org/view?paper=JETIR2507096)**
